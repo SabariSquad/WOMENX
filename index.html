@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SS WOMENX – Women Protection System</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#0c0f14;
+  --card:#121720;
+  --text:#e6e8ee;
+  --muted:#9aa3b2;
+  --accent:#4aa3ff;
+  --border:#1e2533;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Inter',sans-serif;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.6;
+}
+
+/* Layout */
+section{
+  padding:70px 20px;
+}
+
+.container{
+  max-width:1000px;
+  margin:auto;
+}
+
+/* Hero */
+.hero{
+  min-height:100vh;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+}
+
+.hero h1{
+  font-size:2.6rem;
+  font-weight:700;
+  margin-bottom:15px;
+}
+
+.hero p{
+  color:var(--muted);
+  max-width:650px;
+  margin:0 auto 30px;
+}
+
+.hero-buttons{
+  display:flex;
+  gap:15px;
+  justify-content:center;
+  flex-wrap:wrap;
+}
+
+.btn{
+  padding:12px 24px;
+  border-radius:6px;
+  text-decoration:none;
+  font-weight:600;
+  border:1px solid var(--border);
+  transition:0.2s;
+}
+
+.btn-primary{
+  background:var(--accent);
+  color:#000;
+  border:none;
+}
+
+.btn-primary:hover{
+  opacity:0.9;
+}
+
+.btn-outline{
+  color:var(--text);
+  background:transparent;
+}
+
+.btn-outline:hover{
+  border-color:var(--accent);
+  color:var(--accent);
+}
+
+/* Cards */
+.card{
+  background:var(--card);
+  border:1px solid var(--border);
+  border-radius:8px;
+  padding:30px;
+}
+
+/* Headings */
+h2{
+  font-size:1.8rem;
+  margin-bottom:20px;
+}
+
+p{
+  color:var(--muted);
+}
+
+/* Lists */
+ul{
+  list-style:none;
+  padding-left:0;
+}
+
+ul li{
+  margin-bottom:12px;
+  padding-left:18px;
+  position:relative;
+}
+
+ul li::before{
+  content:"•";
+  position:absolute;
+  left:0;
+  color:var(--accent);
+}
+
+/* Emergency */
+.emergency{
+  margin:20px 0;
+  font-weight:700;
+  color:#ff6b6b;
+}
+
+/* Footer */
+footer{
+  background:#080b10;
+  border-top:1px solid var(--border);
+  padding:25px 15px;
+  text-align:center;
+  font-size:0.9rem;
+  color:var(--muted);
+}
+
+/* Responsive */
+@media(max-width:600px){
+  .hero h1{
+    font-size:2rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <h1>Women Protection | Anti-Abuse | Anti-Rape</h1>
+    <p>
+      SS WOMENX is a women protection system focused on safety, privacy, and responsible support.
+    </p>
+    <div class="hero-buttons">
+      <a class="btn btn-outline" href="https://www.instagram.com/ss_womenx_india" target="_blank">Contact</a>
+      <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSf7rrF1DqqGjObxexbqZrkO2tfOxOD5Ww0L1oX-0_BJMOa60A/viewform" target="_blank">Get Help</a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section>
+  <div class="container card">
+    <h2>About Us</h2>
+    <p>
+      SS WOMENX is a women protection initiative powered by Team SS.
+      We focus on supporting women facing abuse, harassment, and safety threats through
+      responsible, safety-first action.
+      We do not promote misuse, false complaints, or public exposure.
+    </p>
+  </div>
+</section>
+
+<!-- WHAT WE DO -->
+<section>
+  <div class="container card">
+    <h2>What We Do</h2>
+    <ul>
+      <li>Support women in distress</li>
+      <li>Prioritize privacy and confidentiality</li>
+      <li>Encourage safety-first actions</li>
+      <li>Promote responsible and lawful approaches</li>
+    </ul>
+  </div>
+</section>
+
+<!-- HOW WE HELP -->
+<section>
+  <div class="container card">
+    <h2>How We Help</h2>
+    <ul>
+      <li>Emergency guidance when required</li>
+      <li>Safety awareness and support</li>
+      <li>Respectful handling of concerns</li>
+      <li>Direction towards appropriate help channels</li>
+    </ul>
+  </div>
+</section>
+
+<!-- GET HELP -->
+<section>
+  <div class="container card">
+    <h2>Get Help</h2>
+    <p>
+      If you are facing abuse or safety threats, you may reach out through our official channels.
+      For immediate danger, contact emergency services.
+    </p>
+
+    <div class="emergency">Emergency: 112 | 181</div>
+
+    <div class="hero-buttons">
+      <a class="btn btn-outline" href="https://www.instagram.com/ss_womenx_india" target="_blank">Contact on Instagram</a>
+      <a class="btn btn-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSf7rrF1DqqGjObxexbqZrkO2tfOxOD5Ww0L1oX-0_BJMOa60A/viewform" target="_blank">Submit Help Request</a>
+    </div>
+  </div>
+</section>
+
+<!-- DISCLAIMER -->
+<section>
+  <div class="container card">
+    <h2>Disclaimer</h2>
+    <p>
+      SS WOMENX does not support fake, revenge, or false complaints.
+      We do not interfere directly in legal proceedings.
+      We do not publicly expose victims or individuals.
+      Our role is limited to responsible support and safety guidance.
+    </p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    SS WOMENX – Women Protection System<br>
+    Powered by Team SS<br>
+    India
+  </div>
+</footer>
+
+</body>
+</html>
